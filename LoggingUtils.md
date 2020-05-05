@@ -2,6 +2,11 @@ Here we have some utilities for logging!
 
 Using this module also includes a custom lint rule to highlight default android log statements to the new loggingutils ones.
 
+[![](https://jitpack.io/v/jakepurple13/HelpfulTools.svg)](https://jitpack.io/#jakepurple13/HelpfulTools)
+```gradle
+implementation 'com.github.jakepurple13.HelpfulTools:loggingutils:{version}'
+```
+
 ```kotlin
 //Default Android Logs
 Log.w("Hello", "World")
