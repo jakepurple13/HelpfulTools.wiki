@@ -8,14 +8,15 @@ First of all! Add JitPack! For more information [Go here](https://jitpack.io/#ja
 ```gradle
 	allprojects {
 		repositories {
-			...
+			//...
 			maven { url 'https://jitpack.io' }
 		}
 	}
 ```
 Then add the dependency:
+[![](https://jitpack.io/v/jakepurple13/HelpfulTools.svg)](https://jitpack.io/#jakepurple13/HelpfulTools)
 ```gradle
-	implementation 'com.github.jakepurple13.DragSwipeApp:dragswipe:v2.0'
+	implementation 'com.github.jakepurple13.HelpfulTools:dragswipe:{version}'
 ```
 
 1. First: extend DragSwipeAdapter
@@ -98,12 +99,8 @@ override fun getMovementFlags(
 ```
 
 # Extensions!
-I have also included some fun extensions! To use them:
-```gradle
-	dependencies {
-		implementation 'com.github.jakepurple13.DragSwipeApp:dragswipeex:v2.0'
-	}
-```
+I have also included some fun extensions!
+
 These add some small fun things.
 ```kotlin
     val adapter = DragSwipeAdapter<String, ViewHolder>()
