@@ -1,9 +1,9 @@
-Super easy way to convert objects to json and json string's to objects!
-
 [![](https://jitpack.io/v/jakepurple13/HelpfulTools.svg)](https://jitpack.io/#jakepurple13/HelpfulTools)
 ```groovy
 implementation 'com.github.jakepurple13.HelpfulTools:gsonutils:{version}'
 ```
+
+Super easy way to convert objects to json and json string's to objects!
 
 To use:
 ```kotlin
