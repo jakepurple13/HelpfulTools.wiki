@@ -58,3 +58,12 @@ val screenOn: BroadcastReceiver = Context.screenOn { _,_ -> println("Screen turn
 ```
 
 # [Collections](https://github.com/jakepurple13/HelpfulTools/blob/master/helpfulutils/src/main/java/com/programmersbox/helpfulutils/CollectionUtils.kt)
+
+# [Context](https://github.com/jakepurple13/HelpfulTools/blob/master/helpfulutils/src/main/java/com/programmersbox/helpfulutils/ContextUtils.kt)
+```kotlin
+
+var Context.key: String? by sharedPrefDelegate()
+
+val Context.sharedPref get() = defaultSharedPref
+
+```
