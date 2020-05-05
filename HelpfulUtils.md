@@ -7,7 +7,7 @@ There are lots of utilities here. These are ones that don't fit into the other c
 
 # [HelpfulUtils](https://github.com/jakepurple13/HelpfulTools/tree/master/helpfulutils/src/main/java/com/programmersbox/helpfulutils)
 
-# [Permissions](https://github.com/jakepurple13/HelpfulTools/blob/master/helpfulutils/src/main/java/com/programmersbox/helpfulutils/ActivityUtils.kt)
+## [Permissions](https://github.com/jakepurple13/HelpfulTools/blob/master/helpfulutils/src/main/java/com/programmersbox/helpfulutils/ActivityUtils.kt)
 ```kotlin
 requestPermissions(Manifest.permission.READ_EXTERNAL_STORAGE, Manifest.permission.WRITE_EXTERNAL_STORAGE) {
     println(it.isGranted)
@@ -16,7 +16,7 @@ requestPermissions(Manifest.permission.READ_EXTERNAL_STORAGE, Manifest.permissio
 }
 ```
 
-# [Biometric](https://github.com/jakepurple13/HelpfulTools/blob/master/helpfulutils/src/main/java/com/programmersbox/helpfulutils/BiometricUtils.kt)
+## [Biometric](https://github.com/jakepurple13/HelpfulTools/blob/master/helpfulutils/src/main/java/com/programmersbox/helpfulutils/BiometricUtils.kt)
 ```kotlin
 BiometricBuilder.biometricBuilder(/*FragmentActivity*/) {
 
@@ -47,7 +47,7 @@ BiometricBuilder.biometricBuilder(/*FragmentActivity*/) {
 }
 ```
 
-# [Broadcast Receivers](https://github.com/jakepurple13/HelpfulTools/blob/master/helpfulutils/src/main/java/com/programmersbox/helpfulutils/BroadcastReceiverUtils.kt)
+## [Broadcast Receivers](https://github.com/jakepurple13/HelpfulTools/blob/master/helpfulutils/src/main/java/com/programmersbox/helpfulutils/BroadcastReceiverUtils.kt)
 ```kotlin
 
 val time: BroadcastReceiver = Context.timeTick { _, _ -> println("Runs every minute") }
@@ -59,9 +59,7 @@ val screenOn: BroadcastReceiver = Context.screenOn { _,_ -> println("Screen turn
 
 ```
 
-# [Collections](https://github.com/jakepurple13/HelpfulTools/blob/master/helpfulutils/src/main/java/com/programmersbox/helpfulutils/CollectionUtils.kt)
-
-# [Context](https://github.com/jakepurple13/HelpfulTools/blob/master/helpfulutils/src/main/java/com/programmersbox/helpfulutils/ContextUtils.kt)
+## [Context](https://github.com/jakepurple13/HelpfulTools/blob/master/helpfulutils/src/main/java/com/programmersbox/helpfulutils/ContextUtils.kt)
 ```kotlin
 
 var Context.key: String? by sharedPrefDelegate()
@@ -70,7 +68,7 @@ val Context.sharedPref get() = defaultSharedPref
 
 ```
 
-# [Notification](https://github.com/jakepurple13/HelpfulTools/blob/master/helpfulutils/src/main/java/com/programmersbox/helpfulutils/NotificationUtils.kt)
+## [Notification](https://github.com/jakepurple13/HelpfulTools/blob/master/helpfulutils/src/main/java/com/programmersbox/helpfulutils/NotificationUtils.kt)
 ```kotlin
 
 createNotificationChannel("testChannel")
@@ -101,7 +99,7 @@ notificationManager.notify(/*notification id*/, notification)
 
 ```
 
-# [QuickAdapter](https://github.com/jakepurple13/HelpfulTools/blob/master/helpfulutils/src/main/java/com/programmersbox/helpfulutils/QuickAdapter.kt)
+## [QuickAdapter](https://github.com/jakepurple13/HelpfulTools/blob/master/helpfulutils/src/main/java/com/programmersbox/helpfulutils/QuickAdapter.kt)
 You can dynamically add items at anytime
 ```kotlin
 recyclerView.quickAdapter(R.layout.support_simple_spinner_dropdown_item, "Hello", "World") {
@@ -114,7 +112,7 @@ recyclerView.quickAdapter(R.layout.support_simple_spinner_dropdown_item, "Jake",
 }
 ```
 
-# [ItemRange](https://github.com/jakepurple13/HelpfulTools/blob/master/helpfulutils/src/main/java/com/programmersbox/helpfulutils/RangeUtils.kt)
+## [ItemRange](https://github.com/jakepurple13/HelpfulTools/blob/master/helpfulutils/src/main/java/com/programmersbox/helpfulutils/RangeUtils.kt)
 ```kotlin
 //this will loop around the items given to it
 var range = ItemRange(1, 2, 3, 4, 5, loop = true)
