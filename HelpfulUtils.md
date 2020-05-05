@@ -71,3 +71,14 @@ val Context.sharedPref get() = defaultSharedPref
 # [Notification](https://github.com/jakepurple13/HelpfulTools/blob/master/helpfulutils/src/main/java/com/programmersbox/helpfulutils/NotificationUtils.kt)
 
 # [QuickAdapter](https://github.com/jakepurple13/HelpfulTools/blob/master/helpfulutils/src/main/java/com/programmersbox/helpfulutils/QuickAdapter.kt)
+You can dynamically add items at anytime
+```kotlin
+recyclerView.quickAdapter(R.layout.support_simple_spinner_dropdown_item, "Hello", "World") {
+    //this is to render the view
+    println(it)
+}
+recyclerView.quickAdapter(R.layout.support_simple_spinner_dropdown_item, "Jake", "Purple") {
+    //this is to render the view
+    println(it)
+}
+```
