@@ -69,6 +69,35 @@ val Context.sharedPref get() = defaultSharedPref
 ```
 
 # [Notification](https://github.com/jakepurple13/HelpfulTools/blob/master/helpfulutils/src/main/java/com/programmersbox/helpfulutils/NotificationUtils.kt)
+```kotlin
+
+createNotificationChannel("testChannel")
+createNotificationGroup("testGroup")
+
+//NotificationDslBuilder has support for below O and above O
+val notification = NotificationDslBuilder.builder(this) {
+    title = "Title"
+    message = "Message"
+    channelId = "testChannel"
+    smallIconId = R.mipmap.ic_launcher
+    autoCancel = true
+    addReplyAction {
+        resultKey = "result"
+        label = "label"
+        actionTitle = "Action Title"
+        actionIcon = R.mipmap.ic_launcher
+        pendingActivity(ReplyService::class.java)
+    }
+    bigTextStyle {
+        summaryText = "Summary"
+        contentTitle = "Content Title"
+        bigText = "Big Text"
+    }
+}
+
+notificationManager.notify(/*notification id*/, notification)
+
+```
 
 # [QuickAdapter](https://github.com/jakepurple13/HelpfulTools/blob/master/helpfulutils/src/main/java/com/programmersbox/helpfulutils/QuickAdapter.kt)
 You can dynamically add items at anytime
@@ -81,4 +110,11 @@ recyclerView.quickAdapter(R.layout.support_simple_spinner_dropdown_item, "Jake",
     //this is to render the view
     println(it)
 }
+```
+
+# [ItemRange](https://github.com/jakepurple13/HelpfulTools/blob/master/helpfulutils/src/main/java/com/programmersbox/helpfulutils/RangeUtils.kt)
+```kotlin
+//this will loop around the items given to it
+var range = ItemRange(1, 2, 3, 4, 5, loop = true)
+range++
 ```
