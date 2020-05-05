@@ -1,7 +1,9 @@
 Here we have some utilities for logging!
 
+Using this module also includes a custom lint rule to highlight default android log statements to the new loggingutils ones.
+
 ```kotlin
-            //Default Android Logs
+//Default Android Logs
 Log.w("Hello", "World")
 Log.wtf("Hello", "World")
 Log.i("Hello", "World")
