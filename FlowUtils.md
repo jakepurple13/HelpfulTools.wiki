@@ -16,5 +16,5 @@ item(6)
 ## [UI Flow](https://github.com/jakepurple13/HelpfulTools/blob/master/flowutils/src/main/java/com/programmersbox/flowutils/UIFlowExtensions.kt)
 These are just like RxBindings.
 ```kotlin
-button.clicks().collectOnUi { println("Button was pressed") }
+view.clicks().collectOnUi { println("Button was pressed") }
 ```
