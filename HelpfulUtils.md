@@ -2,3 +2,14 @@
 ```gradle
 implementation 'com.github.jakepurple13.HelpfulTools:helpfulutils:{version}'
 ```
+
+There are lots of utilities here. These are ones that don't fit into the other categories but aren't considered "fun".
+
+# Permissions
+```kotlin
+requestPermissions(Manifest.permission.READ_EXTERNAL_STORAGE, Manifest.permission.WRITE_EXTERNAL_STORAGE) {
+    println(it.isGranted)
+    println(it.grantedPermissions)
+    println(it.deniedPermissions)
+}
+```
