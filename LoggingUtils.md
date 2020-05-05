@@ -3,6 +3,8 @@
 implementation 'com.github.jakepurple13.HelpfulTools:loggingutils:{version}'
 ```
 
+# [Logging](https://github.com/jakepurple13/HelpfulTools/tree/master/loggingutils/src/main/java/com/programmersbox/loggingutils)
+
 Here we have some utilities for logging!
 
 Using this module also includes a custom lint rule to highlight default android log statements to the new loggingutils ones.
