@@ -44,3 +44,15 @@ BiometricBuilder.biometricBuilder(/*FragmentActivity*/) {
     }
 }
 ```
+
+# Broadcast Receivers
+```kotlin
+
+val time: BroadcastReceiver = Context.timeTick { _, _ -> println("Runs every minute") }
+
+val batteryInfo: BroadcastReceiver = Context.battery { info: Battery -> println(info) } 
+
+val screenOff: BroadcastReceiver = Context.screenOff { _,_ -> println("Screen turned off") } 
+val screenOn: BroadcastReceiver = Context.screenOn { _,_ -> println("Screen turned on") } 
+
+```
