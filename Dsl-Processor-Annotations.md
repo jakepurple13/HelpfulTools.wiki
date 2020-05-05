@@ -62,3 +62,62 @@ fun PersonBuilder.age(block: Int) {
 }
 
 ```
+
+This even works in Java:
+```java
+
+@DslMarker
+public @interface JavaDslMarker {
+
+}
+
+@DslClass(dslMarker = JavaDslMarker.class)
+public class JavaDslBuilder {
+    int num = 4;
+
+    @DslField(name = "javaName", comment = "This is a java one")
+    String name = "";
+
+    Function0<Unit> function = () -> null;
+
+    @DslField(name = "functionOne", comment = "This is a java one")
+    Function0<Unit> function1 = () -> null;
+
+    static void javaDslBuild(Function1<JavaDslBuilder, Unit> block) {
+        JavaDslBuilder dsl = new JavaDslBuilder();
+        block.invoke(dsl);
+        dsl.function.invoke();
+        dsl.function1.invoke();
+    }
+}
+```
+
+Generates:
+```java
+@JavaDslMarker
+fun JavaDslBuilder.function(block: Function0<Unit>) {
+  function = block
+}
+
+@JavaDslMarker
+fun JavaDslBuilder.num(block: Int) {
+  num = block
+}
+
+/**
+ * This is a java one
+ */
+@DslFieldMarker
+fun JavaDslBuilder.javaName(block: String) {
+  name = block
+}
+
+/**
+ * This is a java one
+ */
+@DslFieldMarker
+fun JavaDslBuilder.functionOne(block: Function0<Unit>) {
+  function1 = block
+}
+
+```
