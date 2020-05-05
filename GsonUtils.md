@@ -3,6 +3,8 @@
 implementation 'com.github.jakepurple13.HelpfulTools:gsonutils:{version}'
 ```
 
+# [Gson](https://github.com/jakepurple13/HelpfulTools/blob/master/gsonutils/src/main/java/com/programmersbox/gsonutils/GsonUtils.kt)
+
 Super easy way to convert objects to json and json string's to objects!
 
 To use:
@@ -27,7 +29,8 @@ getSharedPreferences("SharedPreferences", Context.MODE_PRIVATE).edit().putObject
 val item3 = getSharedPreferences("SharedPreferences", Context.MODE_PRIVATE).getObject<GsonObject>("gson")
 ```
 
-Along with some network methods:
+
+Along with some [network](https://github.com/jakepurple13/HelpfulTools/blob/master/gsonutils/src/main/java/com/programmersbox/gsonutils/ApiUtils.kt) methods:
 ```kotlin
 val string = getApi("api url")
 val apiObject = getJsonApi<GsonObject>("api url")
