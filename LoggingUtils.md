@@ -35,7 +35,7 @@ Loged.fe("Hello World")
 Loged.fd("Hello World")
 ```
 
-These are the outputs of the ccode above
+These are the outputs of the code above
 
 ```
 W/Hello: World
