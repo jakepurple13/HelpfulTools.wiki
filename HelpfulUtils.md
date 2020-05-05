@@ -13,3 +13,34 @@ requestPermissions(Manifest.permission.READ_EXTERNAL_STORAGE, Manifest.permissio
     println(it.deniedPermissions)
 }
 ```
+
+# Biometric
+```kotlin
+BiometricBuilder.biometricBuilder(/*FragmentActivity*/) {
+
+    authSuccess {
+        "Success"
+    }
+
+    authError { _, _ ->
+        "Error"
+    }
+
+    authFailed {
+        "Failed"
+    }
+
+    error {
+        "Error"
+    }
+
+    promptInfo {
+        title = "Testing"
+        subtitle = "Tester"
+        description = "Test"
+        negativeButton = null
+        confirmationRequired = true
+        deviceCredentialAllowed = true
+    }
+}
+```
