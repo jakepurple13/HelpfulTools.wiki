@@ -8,6 +8,10 @@ implementation 'com.github.jakepurple13.HelpfulTools:dslannotations:{version}'
 kapt "com.github.jakepurple13.HelpfulTools:dslprocessor:{version}"
 ```
 
+### [Dsl Processor](https://github.com/jakepurple13/HelpfulTools/tree/master/dslprocessor/src/main/java/com/programmersbox/dslprocessor)
+
+### [Dsl Annotations](https://github.com/jakepurple13/HelpfulTools/tree/master/dslannotations/src/main/java/com/programmersbox/dslannotations)
+
 Example:
 ```kotlin
 
