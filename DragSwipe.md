@@ -22,7 +22,7 @@ Then add the dependency:
 1. First: extend DragSwipeAdapter
 	
     ```kotlin
-    class TestAdapter(stuff: ArrayList<Int>): DragSwipeAdapter<Int, ViewHolder>(stuff)
+    class TestAdapter(stuff: MutableList<Int>): DragSwipeAdapter<Int, ViewHolder>(stuff)
     ```
 2. Call the DragSwipeUtils.setDragSwipe method
 
@@ -116,13 +116,13 @@ These add some small fun things.
     
     val location = adapter["Hello"]
     
-    adapter[5..6] = arrayListOf("Hi", "World")
+    adapter[5..6] = mutableListOf("Hi", "World")
     
     adapter += "Bye"
     adapter -= "Bye"
     
-    adapter += arrayListOf("Hi", "World")
-    adapter -= arrayListOf("Hi", "World")
+    adapter += mutableListOf("Hi", "World")
+    adapter -= mutableListOf("Hi", "World")
     
     val bool = "Hello" in adapter
     
