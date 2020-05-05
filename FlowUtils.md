@@ -11,7 +11,7 @@ val item = FlowItem(4)
 item.setValue(5)
 item.collectOnUI { println(it) }
 item(6)
-val num = item()
+val num: Int = item()
 ```
 
 ## [UI Flow](https://github.com/jakepurple13/HelpfulTools/blob/master/flowutils/src/main/java/com/programmersbox/flowutils/UIFlowExtensions.kt)
