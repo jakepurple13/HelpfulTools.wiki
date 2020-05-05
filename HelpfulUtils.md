@@ -67,3 +67,7 @@ var Context.key: String? by sharedPrefDelegate()
 val Context.sharedPref get() = defaultSharedPref
 
 ```
+
+# [Notification](https://github.com/jakepurple13/HelpfulTools/blob/master/helpfulutils/src/main/java/com/programmersbox/helpfulutils/NotificationUtils.kt)
+
+# [QuickAdapter](https://github.com/jakepurple13/HelpfulTools/blob/master/helpfulutils/src/main/java/com/programmersbox/helpfulutils/QuickAdapter.kt)
